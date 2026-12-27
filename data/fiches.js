@@ -1508,7 +1508,7 @@ const FICHES_4SI2 = {
   "date": "2026-11-23",
   "tri": 1,
   "nature": "cours",
-  "domaines": "JavaScript",
+  "domaines": "PHP",
   "pages": "p. 91-94",
   "duree": 120,
   "objectifs": [
@@ -1596,7 +1596,7 @@ const FICHES_4SI2 = {
   "date": "2026-11-27",
   "tri": 1,
   "nature": "cours",
-  "domaines": "JavaScript",
+  "domaines": "PHP",
   "pages": "p. 91-94",
   "duree": 120,
   "objectifs": [
@@ -1684,7 +1684,7 @@ const FICHES_4SI2 = {
   "date": "2026-11-30",
   "tri": 1,
   "nature": "cours",
-  "domaines": "CSS3 / HTML5",
+  "domaines": "PHP",
   "pages": "p. 87-90, 83-85",
   "duree": 120,
   "objectifs": [

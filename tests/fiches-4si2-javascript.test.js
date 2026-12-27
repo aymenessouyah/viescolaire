@@ -44,6 +44,22 @@ test('la répartition ne conserve pas d’ancien résumé SQL dans les séances 
   }
 });
 
+test('les séances des 23, 27 et 30 novembre 2026 sont marquées PHP', () => {
+  const attendues = [
+    [18, '2026-11-23'],
+    [19, '2026-11-27'],
+    [20, '2026-11-30']
+  ];
+  for (const [n, date] of attendues) {
+    const f = fiches[n];
+    const p = plan.find(s => s.num === n);
+    assert.equal(f.date, date);
+    assert.equal(f.domaines, 'PHP');
+    assert.equal(p.iso, date);
+    assert.equal(p.d, 'PHP');
+  }
+});
+
 function node() {
   return {
     innerHTML: '', textContent: '', value: '', hidden: false, dataset: {}, style: {},
