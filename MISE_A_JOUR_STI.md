@@ -1,5 +1,20 @@
 # Vie scolaire — hors ligne et synchronisation dans les deux sens
 
+## 4SI2 — séances JavaScript du 2e trimestre — `v1.34.26` (mise à jour 2026-11-11, GMT+1)
+
+Les six premières séances du 2e trimestre, du **4 au 22 janvier 2027**, sont réorientées vers **JavaScript**, en cohérence avec les fiches du Smart Book (pages 91 à 94) :
+
+- sélection et modification des éléments du DOM ;
+- événements et écouteurs ;
+- validation d'un formulaire ;
+- fonctions du cours et méthodes de chaînes ;
+- objets natifs : tableaux, `Date` et `Math` ;
+- atelier de mini-projet interactif avant le DC3.
+
+Les dates, les numéros de séance, les devoirs et les séances postérieures sont conservés. `data/repartition4SI2.js` reste un fichier de données modifiable sans toucher au code de l'application.
+
+Tests : **300/300**.
+
 ## Dates des devoirs modifiables — `v1.34.24` (mise à jour 2026-11-16, GMT+1)
 
 Le professeur reste maître des dates. Celles du pré-remplissage « DC / DS officiels » ne sont que des propositions.
