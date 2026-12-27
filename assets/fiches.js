@@ -37,6 +37,15 @@ let filtre = { tri: 0, nature: '', q: '' };
 let ctxN = null;
 let classic = null;          // référence à l'ancienne modale (cahier de textes)
 
+/* Les fiches marquées contenuRevision peuvent être actualisées sans effacer
+   les titres personnalisés du professeur. Les anciennes copies locales ne
+   conservent pas les domaines, les axes et les objectifs du fichier de données. */
+const CONTENT_FIELDS = [
+  'domaines', 'pages', 'objectifs', 'methode', 'prerequis', 'criteres',
+  'etapes', 'maison', 'trace', 'erreurs', 'prerequis_technique', 'axes',
+  'objectifs_cours'
+];
+
 /* ------------------------------------------------------------ utilitaires */
 function base(c) { return (root.STI_DATA && root.STI_DATA[FICHES_CLS[c || ficCls].cle]) || {}; }
 /* la liste rend les fiches EFFECTIVES : titre saisi, modules, etc. Sans cela, la
@@ -46,11 +55,36 @@ function list() { return Object.values(base()).map(b => fiche(b.n)).sort((a, b) 
 function D(iso) { return new Date(iso + 'T00:00:00'); }
 function esc(t) { return String(t == null ? '' : t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 function clone(o) { return JSON.parse(JSON.stringify(o)); }
+
+function migrateEdits() {
+  let changed = false;
+  Object.keys(FICHES_CLS).forEach(c => {
+    const data = (root.STI_DATA && root.STI_DATA[FICHES_CLS[c].cle]) || {};
+    Object.keys(data).forEach(n => {
+      const b = data[n], key = c + '|' + n, e = edits[key];
+      if (!b || !b.contenuRevision || !e || e.contenuRevision === b.contenuRevision) return;
+      const next = Object.assign({}, e);
+      CONTENT_FIELDS.forEach(k => {
+        if (Object.prototype.hasOwnProperty.call(b, k)) next[k] = clone(b[k]);
+      });
+      next.contenuRevision = b.contenuRevision;
+      /* Un titre encore automatique suit la répartition ; un titre réellement
+         personnalisé par le professeur est conservé. */
+      const record = root.store && root.store.seances && root.store.seances[key];
+      if (record && record.titleFromFiche === true && record.title === e.titre) delete next.titre;
+      edits[key] = next;
+      changed = true;
+    });
+  });
+  if (changed) persist();
+}
+
 function fmtLong(iso) { const d = D(iso); return JOURS[d.getDay()] + ' ' + d.getDate() + ' ' + MOIS[d.getMonth()] + ' ' + d.getFullYear(); }
 function fmtShort(iso) { const d = D(iso); return String(d.getDate()).padStart(2,'0') + '/' + String(d.getMonth()+1).padStart(2,'0') + '/' + d.getFullYear(); }
 
 function load() {
   try { edits = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { edits = {}; }
+  migrateEdits();
 }
 function persist() {
   try { localStorage.setItem(KEY, JSON.stringify(edits)); } catch (e) {}
@@ -792,6 +826,7 @@ function commit(f) {
     titre: f.titre, modules: f.modules, methode: f.methode, maison: f.maison,
     objectifs: f.objectifs, prerequis: f.prerequis, criteres: f.criteres,
     etapes: f.etapes, duree: f.duree, projet: f.projet,
+    contenuRevision: f.contenuRevision,
     version: 2, modifie: new Date().toISOString()
   };
   persist();
@@ -944,7 +979,8 @@ function save() {
   edits[ficCls + '|' + ctxN] = {
     titre: f.titre, modules: f.modules, methode: f.methode, maison: f.maison,
     objectifs: f.objectifs, prerequis: f.prerequis, criteres: f.criteres,
-    etapes: f.etapes, version: 1, modifie: new Date().toISOString()
+    etapes: f.etapes, contenuRevision: f.contenuRevision,
+    version: 1, modifie: new Date().toISOString()
   };
   persist();
   /* report facultatif vers le cahier de textes de l'application */

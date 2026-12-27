@@ -1,5 +1,18 @@
 # Vie scolaire — hors ligne et synchronisation dans les deux sens
 
+## 4SI2 — domaines, résumés et objectifs des fiches JavaScript — `v1.34.27` (mise à jour 2026-11-11, GMT+1)
+
+Les fiches **23 à 28**, du **4 au 22 janvier 2027**, sont corrigées dans `data/fiches.js` et harmonisées avec `data/repartition4SI2.js` :
+
+- domaine **JavaScript** pour les six séances ;
+- résumés `axes` réécrits, sans les anciens contenus SQL ou bases de données ;
+- trois objectifs distincts pour chaque partie de la séance ;
+- prérequis, critères de réussite, déroulé et travail à la maison alignés sur JavaScript.
+
+Les titres personnalisés enregistrés dans le navigateur sont conservés. Le champ `contenuRevision` permet d’actualiser les anciennes copies locales sans effacer ces titres. Les dates, numéros de séance et évaluations sont inchangés.
+
+Tests : **303/303**.
+
 ## 4SI2 — séances JavaScript du 2e trimestre — `v1.34.26` (mise à jour 2026-11-11, GMT+1)
 
 Les six premières séances du 2e trimestre, du **4 au 22 janvier 2027**, sont réorientées vers **JavaScript**, en cohérence avec les fiches du Smart Book (pages 91 à 94) :
