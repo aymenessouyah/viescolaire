@@ -1,5 +1,17 @@
 # Vie scolaire — hors ligne et synchronisation dans les deux sens
 
+## 4SI2 — domaine PHP des séances de novembre — `v1.34.28` (mise à jour 2026-11-11, GMT+1)
+
+Les domaines des séances **18, 19 et 20** de la 4SI2 sont passés à **PHP** dans `data/fiches.js` et `data/repartition4SI2.js` :
+
+- séance 18 — **23 novembre 2026** ;
+- séance 19 — **27 novembre 2026** ;
+- séance 20 — **30 novembre 2026**.
+
+Seuls les champs de domaine sont modifiés : les titres, les contenus et les dates sont conservés. Un test de non-régression vérifie ces trois associations date/domaine dans les deux fichiers.
+
+Tests : **304/304**.
+
 ## 4SI2 — domaines, résumés et objectifs des fiches JavaScript — `v1.34.27` (mise à jour 2026-11-11, GMT+1)
 
 Les fiches **23 à 28**, du **4 au 22 janvier 2027**, sont corrigées dans `data/fiches.js` et harmonisées avec `data/repartition4SI2.js` :
