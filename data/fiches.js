@@ -1942,471 +1942,483 @@ const FICHES_4SI2 = {
  },
  "23": {
   "n": 23,
-  "titre": "Bases de données — contraintes d'intégrité et correction de représentations",
+  "titre": "JavaScript — rappel sur les notions de base, les types, les entrées/sorties : fonctions et appel d’une fonction",
   "date": "2027-01-04",
   "tri": 2,
   "nature": "cours",
-  "domaines": "SQL / BD",
-  "pages": "p. 95",
+  "domaines": "JavaScript",
+  "pages": "p. 91",
   "duree": 120,
   "objectifs": [
    {
-    "titre": "SQL · BD",
+    "titre": "Notions de base et types",
     "items": [
-     "Cardinalités",
-     "Base de données",
-     "Table / relation",
-     "Clé composée"
+     "Déclarer des variables avec let et choisir le type primitif adapté",
+     "Utiliser =, ===, !==, &&, || et !"
     ]
    },
    {
-    "titre": "Contraintes de domaine, de table, référentielle",
+    "titre": "Entrées et sorties",
     "items": [
-     "Identifier les trois familles de contraintes et leur rôle."
+     "Utiliser prompt, alert et console.log",
+     "Afficher une valeur avec la fonction afficher"
     ]
    },
    {
-    "titre": "Représentation graphique et textuelle",
+    "titre": "Fonctions",
     "items": [
-     "Convertir une représentation graphique en représentation textuelle et inversement."
+     "Déclarer et appeler une fonction avec paramètres et return",
+     "Repérer la portée locale et globale"
     ]
    }
   ],
   "methode": "Les connaissances se construisent et ne s'apprennent pas : le point de départ est l'action, à partir de laquelle l'apprenant engage une réflexion sur les objectifs de la séance.",
   "prerequis": [
-   "Modèle relationnel et LDD (séance 4)",
-   "le 1er trimestre a introduit les jointures (séance 14)"
+   "JavaScript de 3e année : variables, types, opérateurs et fonctions"
   ],
   "criteres": [
-   "Un schéma se lit dans l'ordre : entités, identifiants, associations, cardinalités, contraintes — et chaque clé étrangère doit correspondre à une clé primaire existante.",
-   "Produire : Correction collective du schéma piégé, puis conversion graphique → textuelle.",
-   "Éviter : Confondre cardinalité et clé étrangère."
+   "Une variable est déclarée avec let, une comparaison utilise === et une fonction renvoie un résultat avec return.",
+   "Produire : un script qui demande une valeur, la convertit et affiche un message puis le résultat.",
+   "Éviter : confondre l’affectation = avec la comparaison ===."
   ],
   "etapes": [
    {
     "etape": "Rappel",
     "duree": 15,
-    "prof": "Poser des questions pour rappeler les bases : Modèle relationnel et LDD (séance 4) ; le 1er trimestre a introduit les jointures (séance 14).",
+    "prof": "Poser des questions pour rappeler les bases : JavaScript de 3e année : variables, types, opérateurs et fonctions.",
     "eleves": "• Répondent aux questions",
-    "moyens": "XAMPP / phpMyAdmin · base d'examen"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Mise en situation",
     "duree": 10,
-    "prof": "Un schéma de base fourni comporte trois défauts volontaires (clé étrangère oubliée, cardinalité fausse, champ non atomique). Les élèves ont dix minutes pour les trouver. Présenter les consignes : Correction collective du schéma piégé, puis conversion graphique → textuelle.",
+    "prof": "Un formulaire demande le nom et l’âge d’un adhérent ; le script doit afficher un message d’accueil et un résultat calculé. Présenter les consignes : Trois mini-programmes : saisie, conversion et fonction de calcul.",
     "eleves": "• Découvrent la situation et les consignes • Formulent le problème",
-    "moyens": "XAMPP / phpMyAdmin · base d'examen"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Constatations",
     "duree": 90,
-    "prof": "Rappel des contraintes et de leur écriture SQL ; conventions d'écriture (clé primaire soulignée, clé étrangère suivie de #) ; méthode de relecture d'un schéma : entités, clés, associations, cardinalités, contraintes. Assister à la correction pour chaque élève ; Deux schémas extraits de sujets de bac : détection d'anomalies, correction et justification écrite.",
-    "eleves": "• Réalisent l'activité • Corrigent leurs erreurs avec l'aide de l'enseignant",
-    "moyens": "XAMPP / phpMyAdmin · base d'examen"
+    "prof": "let, types primitifs, opérateurs, prompt, alert, console.log, déclaration et appel de fonctions, paramètres et return. Assister à la correction pour chaque élève ; Exercice guidé : nomValide et doubler, puis vérification des résultats dans la console.",
+    "eleves": "• Réalisent l’activité • Corrigent leurs erreurs avec l’aide de l’enseignant",
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Évaluation",
     "duree": 5,
-    "prof": "Demander aux élèves : • Cardinalités • Base de données • Table / relation • Confondre cardinalité et clé étrangère. • Laisser un champ composé (adresse complète) dans une seule colonne.",
+    "prof": "Demander aux élèves : • Déclarer des variables avec let et choisir le type primitif adapté ; Utiliser =, ===, !==, &&, || et ! • Utiliser prompt, alert et console.log ; Afficher une valeur avec la fonction afficher • Déclarer et appeler une fonction avec paramètres et return ; Repérer la portée locale et globale • Utiliser = au lieu de === dans une condition.",
     "eleves": "• Répondent aux questions • Discutent entre eux pour valoriser leurs acquis",
-    "moyens": "XAMPP / phpMyAdmin · base d'examen"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    }
   ],
-  "maison": "Corriger le troisième schéma distribué et rédiger la justification en trois lignes.",
-  "trace": "Un schéma se lit dans l'ordre : entités, identifiants, associations, cardinalités, contraintes — et chaque clé étrangère doit correspondre à une clé primaire existante.",
+  "maison": "Terminer les trois mini-programmes et ajouter une fonction qui double un nombre.",
+  "trace": "Une fonction se déclare, s’appelle avec des paramètres et renvoie un résultat avec return.",
   "erreurs": [
-   "Confondre cardinalité et clé étrangère.",
-   "Laisser un champ composé (adresse complète) dans une seule colonne."
+   "Utiliser = au lieu de === dans une condition",
+   "Oublier return dans une fonction de calcul"
   ],
-  "prerequis_technique": "Modèle relationnel et LDD (séance 4) ; le 1er trimestre a introduit les jointures (séance 14).",
+  "prerequis_technique": "JavaScript de 3e année : variables, types, opérateurs et fonctions",
   "axes": [
-   "Contraintes de domaine, de table, référentielle",
-   "Représentation graphique et textuelle",
-   "Détection et correction d'anomalies"
+   "Notions de base et types",
+   "Entrées et sorties",
+   "Fonctions"
   ],
   "objectifs_cours": [
-   "Identifier les trois familles de contraintes et leur rôle.",
-   "Convertir une représentation graphique en représentation textuelle et inversement.",
-   "Détecter les anomalies d'un schéma proposé et le corriger."
-  ]
+   "Déclarer des variables et choisir le bon type.",
+   "Utiliser les entrées et les sorties JavaScript.",
+   "Écrire et appeler une fonction avec paramètres et return."
+  ],
+  "contenuRevision": 1
  },
  "24": {
   "n": 24,
-  "titre": "Sujets théoriques de bac (2020 et 2021) — correction commentée",
+  "titre": "JavaScript — utilisation des objets : String, Maths, Date",
   "date": "2027-01-08",
   "tri": 2,
   "nature": "cours",
-  "domaines": "Bac théorique",
-  "pages": "p. 95-96",
+  "domaines": "JavaScript",
+  "pages": "p. 91-92",
   "duree": 120,
   "objectifs": [
    {
-    "titre": "Questions de cours",
+    "titre": "Objets String",
     "items": [
-     "Se confronter à la forme exacte des questions théoriques du bac."
+     "length, charAt, indexOf, slice et substring",
+     "toUpperCase, toLowerCase, trim et replace"
     ]
    },
    {
-    "titre": "Schéma et contraintes",
+    "titre": "Objets Math et Number",
     "items": [
-     "Comparer ses réponses au barème officiel."
+     "round, floor, ceil, abs, min, max et random",
+     "Number, isNaN et Number.isInteger"
     ]
    },
    {
-    "titre": "Requêtes SQL du sujet",
+    "titre": "Objet Date",
     "items": [
-     "Repérer les questions à rédiger (justification) et celles à calculer."
+     "new Date, getFullYear, getMonth, getDate et getHours",
+     "setFullYear et setHours"
     ]
    }
   ],
   "methode": "Les connaissances se construisent et ne s'apprennent pas : le point de départ est l'action, à partir de laquelle l'apprenant engage une réflexion sur les objectifs de la séance.",
   "prerequis": [
-   "Séance 23",
-   "SQL du 1er trimestre"
+   "Séance 23 : variables, opérateurs et fonctions"
   ],
   "criteres": [
-   "Une question théorique se répond avec le vocabulaire du cours : « clé étrangère », « contrainte d'intégrité référentielle », pas avec des périphrases.",
-   "Produire : Traitement du sujet 2020 en 40 minutes, conditions réelles.",
-   "Éviter : Répondre par un exemple au lieu d'une définition."
+   "Les indices commencent à 0 et getMonth() renvoie un mois de 0 à 11.",
+   "Produire : initiales d’un nom, arrondi d’une note et affichage d’une date au format jj/mm/aaaa.",
+   "Éviter : oublier new pour Date ou confondre Math.random() avec un entier."
   ],
   "etapes": [
    {
     "etape": "Rappel",
     "duree": 15,
-    "prof": "Poser des questions pour rappeler les bases : Séance 23 ; SQL du 1er trimestre.",
+    "prof": "Poser des questions pour rappeler les bases : Séance 23 : variables, opérateurs et fonctions.",
     "eleves": "• Répondent aux questions",
-    "moyens": "Sujet du bac · barème · copies"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Mise en situation",
     "duree": 10,
-    "prof": "Les sujets 2020 et 2021 sont distribués en deux rotations : la moitié de la classe traite l'un, l'autre moitié l'autre, puis on échange les corrigés. Présenter les consignes : Traitement du sujet 2020 en 40 minutes, conditions réelles.",
+    "prof": "Une page doit afficher les initiales d’un adhérent, une note arrondie et la date du jour. Présenter les consignes : Trois mini-programmes guidés sur String, Math et Date.",
     "eleves": "• Découvrent la situation et les consignes • Formulent le problème",
-    "moyens": "Sujet du bac · barème · copies"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Constatations",
     "duree": 90,
-    "prof": "Structure d'un sujet théorique de STI : questions de cours, schéma à compléter ou à corriger, écriture de requêtes ; attentes du correcteur : vocabulaire exact, requête syntaxiquement valide, justification. Assister à la correction pour chaque élève ; Correction commentée au barème, puis traitement du sujet 2021 en autonomie et échange des corrigés entre binômes.",
-    "eleves": "• Réalisent l'activité • Corrigent leurs erreurs avec l'aide de l'enseignant",
-    "moyens": "Sujet du bac · barème · copies"
+    "prof": "length, charAt, indexOf, slice, substring, toUpperCase, toLowerCase, trim et replace ; Math.round, floor, ceil, abs, min, max et random ; Number, isNaN ; new Date et méthodes de lecture et de modification. Assister à la correction pour chaque élève ; Exercice : statistiques simples sur un tableau de notes et affichage de la date dans la page.",
+    "eleves": "• Réalisent l’activité • Corrigent leurs erreurs avec l’aide de l’enseignant",
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Évaluation",
     "duree": 5,
-    "prof": "Demander aux élèves : • Base de données • Table / relation • Clé composée • Répondre par un exemple au lieu d'une définition. • Requête écrite sans respecter la casse et la ponctuation.",
+    "prof": "Demander aux élèves : • length, charAt, indexOf, slice et substring ; toUpperCase, toLowerCase, trim et replace • round, floor, ceil, abs, min, max et random ; Number, isNaN et Number.isInteger • new Date, getFullYear, getMonth, getDate et getHours ; setFullYear et setHours • Oublier +1 pour afficher getMonth().",
     "eleves": "• Répondent aux questions • Discutent entre eux pour valoriser leurs acquis",
-    "moyens": "Sujet du bac · barème · copies"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    }
   ],
-  "maison": "Rédiger proprement la question de schéma du sujet 2021 pour la séance du 15 janvier.",
-  "trace": "Une question théorique se répond avec le vocabulaire du cours : « clé étrangère », « contrainte d'intégrité référentielle », pas avec des périphrases.",
+  "maison": "Reprendre les trois mini-programmes et ajouter une date au format jj/mm/aaaa.",
+  "trace": "String manipule du texte, Math calcule et Date gère les dates ; les indices et les mois commencent à 0.",
   "erreurs": [
-   "Répondre par un exemple au lieu d'une définition.",
-   "Requête écrite sans respecter la casse et la ponctuation."
+   "Oublier +1 pour afficher getMonth()",
+   "Appeler Math.random() sans convertir le résultat en entier"
   ],
-  "prerequis_technique": "Séance 23 ; SQL du 1er trimestre.",
+  "prerequis_technique": "Séance 23 : variables, opérateurs et fonctions",
   "axes": [
-   "Questions de cours",
-   "Schéma et contraintes",
-   "Requêtes SQL du sujet"
+   "Objets String",
+   "Objets Math et Number",
+   "Objet Date"
   ],
   "objectifs_cours": [
-   "Se confronter à la forme exacte des questions théoriques du bac.",
-   "Comparer ses réponses au barème officiel.",
-   "Repérer les questions à rédiger (justification) et celles à calculer."
-  ]
+   "Manipuler le texte avec les méthodes de String.",
+   "Convertir, arrondi et calculer avec Math et Number.",
+   "Créer, lire et modifier une date JavaScript."
+  ],
+  "contenuRevision": 1
  },
  "25": {
   "n": 25,
-  "titre": "SQL — fonctions d'agrégat et regroupements",
+  "titre": "JavaScript — exercices de synthèse portant sur String, Maths, Date",
   "date": "2027-01-11",
   "tri": 2,
   "nature": "cours",
-  "domaines": "SQL / BD",
-  "pages": "p. 96",
+  "domaines": "JavaScript",
+  "pages": "p. 91-93",
   "duree": 120,
   "objectifs": [
    {
-    "titre": "SQL · BD",
+    "titre": "Traiter les chaînes",
     "items": [
-     "Fonctions d'agrégat",
-     "GROUP BY sur une ou deux colonnes",
-     "ordre logique d'exécution (FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY)."
+     "Extraire, normaliser et comparer des chaînes",
+     "Utiliser nomValide et idValide"
     ]
    },
    {
-    "titre": "COUNT, SUM, AVG, MIN, MAX",
+    "titre": "Calculer avec Math et Date",
     "items": [
-     "Choisir l'agrégat adapté à la question posée."
+     "Calculer des statistiques et arrondir",
+     "Former et comparer des dates"
     ]
    },
    {
-    "titre": "GROUP BY",
+    "titre": "Construire un script guidé",
     "items": [
-     "Grouper les résultats et filtrer sur le groupe."
+     "Choisir les fonctions et objets adaptés au besoin",
+     "Tester les résultats dans la console"
     ]
    }
   ],
   "methode": "Les connaissances se construisent et ne s'apprennent pas : le point de départ est l'action, à partir de laquelle l'apprenant engage une réflexion sur les objectifs de la séance.",
   "prerequis": [
-   "SELECT et jointures (séances 6, 14 et 15)"
+   "Séances 23 et 24"
   ],
   "criteres": [
-   "WHERE filtre avant le regroupement, HAVING après ; toute colonne non agrégée du SELECT doit figurer dans le GROUP BY.",
-   "Produire : Six requêtes d'agrégation simple sur la base du club (effectifs, moyennes, extrêmes).",
-   "Éviter : HAVING utilisé à la place de WHERE."
+   "Le script utilise les méthodes adaptées et les résultats sont vérifiés dans la console.",
+   "Produire : un mini-script qui normalise un nom, calcule une moyenne et affiche une date.",
+   "Éviter : multiplier les conversions sans contrôler NaN ou les bornes."
   ],
   "etapes": [
    {
     "etape": "Rappel",
     "duree": 15,
-    "prof": "Poser des questions pour rappeler les bases : SELECT et jointures (séances 6, 14 et 15).",
+    "prof": "Poser des questions pour rappeler les bases : Séances 23 et 24.",
     "eleves": "• Répondent aux questions",
-    "moyens": "XAMPP / phpMyAdmin · base d'examen"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Mise en situation",
     "duree": 10,
-    "prof": "« Combien d'adhérents par niveau, et quelle est la moyenne d'âge des groupes de plus de cinq personnes ? » Deux questions, deux niveaux de filtrage. Présenter les consignes : Six requêtes d'agrégation simple sur la base du club (effectifs, moyennes, extrêmes).",
+    "prof": "Un club veut normaliser les noms, calculer la moyenne des notes et afficher la date de la prochaine séance. Présenter les consignes : Un script de synthèse en trois étapes, puis des cas de test.",
     "eleves": "• Découvrent la situation et les consignes • Formulent le problème",
-    "moyens": "XAMPP / phpMyAdmin · base d'examen"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Constatations",
     "duree": 90,
-    "prof": "Fonctions d'agrégat ; GROUP BY sur une ou deux colonnes ; HAVING ; ordre logique d'exécution (FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY). Assister à la correction pour chaque élève ; Quatre requêtes avec GROUP BY et HAVING ; comparaison d'un même besoin écrit avec WHERE puis avec HAVING pour faire apparaître la différence.",
-    "eleves": "• Réalisent l'activité • Corrigent leurs erreurs avec l'aide de l'enseignant",
-    "moyens": "XAMPP / phpMyAdmin · base d'examen"
+    "prof": "chaînes, Math, Date, fonctions et tests ; normalisation, statistiques, arrondi et format de date. Assister à la correction pour chaque élève ; Exercices guidés puis correction croisée entre binômes.",
+    "eleves": "• Réalisent l’activité • Corrigent leurs erreurs avec l’aide de l’enseignant",
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Évaluation",
     "duree": 5,
-    "prof": "Demander aux élèves : • Fonctions d'agrégat • GROUP BY sur une ou deux colonnes • ordre logique d'exécution (FROM, WHERE, GROUP BY, HAVING, SELECT… • HAVING utilisé à la place de WHERE. • Colonne du SELECT absente du GROUP BY.",
+    "prof": "Demander aux élèves : • Extraire, normaliser et comparer des chaînes ; Utiliser nomValide et idValide • Calculer des statistiques et arrondir ; Former et comparer des dates • Choisir les fonctions et objets adaptés au besoin ; Tester les résultats dans la console • Convertir une valeur sans tester NaN.",
     "eleves": "• Répondent aux questions • Discutent entre eux pour valoriser leurs acquis",
-    "moyens": "XAMPP / phpMyAdmin · base d'examen"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    }
   ],
-  "maison": "Écrire les cinq requêtes d'agrégation de la série ; elles seront réutilisées dans le sujet 2022.",
-  "trace": "WHERE filtre avant le regroupement, HAVING après ; toute colonne non agrégée du SELECT doit figurer dans le GROUP BY.",
+  "maison": "Finir le script de synthèse et fournir deux cas de test.",
+  "trace": "Un bon script commence par le besoin, choisit les objets adaptés puis teste le résultat.",
   "erreurs": [
-   "HAVING utilisé à la place de WHERE.",
-   "Colonne du SELECT absente du GROUP BY."
+   "Convertir une valeur sans tester NaN",
+   "Oublier de vérifier les bornes d’une note"
   ],
-  "prerequis_technique": "SELECT et jointures (séances 6, 14 et 15).",
+  "prerequis_technique": "Séances 23 et 24",
   "axes": [
-   "COUNT, SUM, AVG, MIN, MAX",
-   "GROUP BY",
-   "HAVING et différence avec WHERE"
+   "Traiter les chaînes",
+   "Calculer avec Math et Date",
+   "Construire un script guidé"
   ],
   "objectifs_cours": [
-   "Choisir l'agrégat adapté à la question posée.",
-   "Grouper les résultats et filtrer sur le groupe.",
-   "Distinguer WHERE (filtre de lignes) et HAVING (filtre de groupes)."
-  ]
+   "Manipuler les chaînes avec les méthodes du cours.",
+   "Résoudre des calculs et des dates avec Math et Date.",
+   "Écrire et tester un script complet de synthèse."
+  ],
+  "contenuRevision": 1
  },
  "26": {
   "n": 26,
-  "titre": "Sujet théorique de bac 2022 — correction et série SQL",
+  "titre": "JavaScript — exercices de synthèse portant sur String, Maths, Date",
   "date": "2027-01-15",
   "tri": 2,
   "nature": "cours",
-  "domaines": "Bac théorique · SQL",
-  "pages": "p. 96",
+  "domaines": "JavaScript",
+  "pages": "p. 91-94",
   "duree": 120,
   "objectifs": [
    {
-    "titre": "SQL · BD",
+    "titre": "Exercices en autonomie",
     "items": [
-     "Correction commentée du sujet 2022 : agrégats, jointures et sous-requêtes",
-     "méthode d'écriture d'une requête complexe (tables, liaison, filtre, colonnes, tri)."
+     "Résoudre des exercices sur les chaînes, Math et Date",
+     "Choisir sans aide les méthodes adaptées"
     ]
    },
    {
-    "titre": "Correction du sujet 2022",
+    "titre": "Correction et erreurs",
     "items": [
-     "Analyser un sujet théorique complet et son barème."
+     "Comparer son script au corrigé",
+     "Identifier les erreurs de syntaxe et de méthode"
     ]
    },
    {
-    "titre": "Série SQL ciblée",
+    "titre": "Tests et remédiation",
     "items": [
-     "Écrire les requêtes du sujet sans aide."
+     "Refaire les exercices les moins réussis",
+     "Vérifier les cas limites dans la console"
     ]
    }
   ],
   "methode": "Les connaissances se construisent et ne s'apprennent pas : le point de départ est l'action, à partir de laquelle l'apprenant engage une réflexion sur les objectifs de la séance.",
   "prerequis": [
-   "Séances 24 et 25"
+   "Séance 25 : script de synthèse guidé"
   ],
   "criteres": [
-   "Une requête complexe s'écrit dans un ordre fixe : les tables, la liaison, le filtre, les colonnes, le tri.",
-   "Produire : Correction guidée des questions de schéma et de cours du sujet 2022.",
-   "Éviter : Jointure oubliée alors que la question porte sur deux tables."
+   "Le script est testé avec des cas valides et invalides avant la correction.",
+   "Produire : une série d’exercices terminée, suivie d’une auto-correction argumentée.",
+   "Éviter : recopier le corrigé sans comprendre l’erreur commise."
   ],
   "etapes": [
    {
     "etape": "Rappel",
     "duree": 15,
-    "prof": "Poser des questions pour rappeler les bases : Séances 24 et 25.",
+    "prof": "Poser des questions pour rappeler les bases : Séance 25 : script de synthèse guidé.",
     "eleves": "• Répondent aux questions",
-    "moyens": "Sujet du bac · barème · copies"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Mise en situation",
     "duree": 10,
-    "prof": "Le sujet 2022 est projeté ; les élèves découvrent d'abord les questions, puis proposent un ordre de traitement et une estimation du temps. Présenter les consignes : Correction guidée des questions de schéma et de cours du sujet 2022.",
+    "prof": "Une série d’exercices de synthèse est distribuée pour un travail en autonomie avant le DC3. Présenter les consignes : Une série d’exercices terminée et auto-corrigée.",
     "eleves": "• Découvrent la situation et les consignes • Formulent le problème",
-    "moyens": "Sujet du bac · barème · copies"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Constatations",
     "duree": 90,
-    "prof": "Correction commentée du sujet 2022 : agrégats, jointures et sous-requêtes ; méthode d'écriture d'une requête complexe (tables, liaison, filtre, colonnes, tri). Assister à la correction pour chaque élève ; Série de six requêtes du même type en autonomie, avec corrigé distribué en fin de séance et auto-évaluation.",
-    "eleves": "• Réalisent l'activité • Corrigent leurs erreurs avec l'aide de l'enseignant",
-    "moyens": "Sujet du bac · barème · copies"
+    "prof": "exercices en autonomie sur String, Math et Date ; correction, analyse des erreurs et tests dans la console. Assister à la correction pour chaque élève ; Travail en autonomie, correction croisée puis reprise ciblée des exercices en difficulté.",
+    "eleves": "• Réalisent l’activité • Corrigent leurs erreurs avec l’aide de l’enseignant",
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Évaluation",
     "duree": 5,
-    "prof": "Demander aux élèves : • Correction commentée du sujet 2022 : agrégats, jointures et… • méthode d'écriture d'une requête complexe (tables, liaison, filtre… • Jointure oubliée alors que la question porte sur deux tables. • Agrégat mélangé à une colonne non groupée.",
+    "prof": "Demander aux élèves : • Résoudre des exercices sur les chaînes, Math et Date ; Choisir sans aide les méthodes adaptées • Comparer son script au corrigé ; Identifier les erreurs de syntaxe et de méthode • Refaire les exercices les moins réussis ; Vérifier les cas limites dans la console • Recopier le corrigé sans identifier la cause.",
     "eleves": "• Répondent aux questions • Discutent entre eux pour valoriser leurs acquis",
-    "moyens": "Sujet du bac · barème · copies"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    }
   ],
-  "maison": "Refaire sans aide les deux requêtes les moins réussies de la série.",
-  "trace": "Une requête complexe s'écrit dans un ordre fixe : les tables, la liaison, le filtre, les colonnes, le tri.",
+  "maison": "Refaire les deux exercices les moins réussis et ajouter un cas limite.",
+  "trace": "La correction commence par identifier la cause de l’erreur, pas par recopier la réponse.",
   "erreurs": [
-   "Jointure oubliée alors que la question porte sur deux tables.",
-   "Agrégat mélangé à une colonne non groupée."
+   "Recopier le corrigé sans identifier la cause",
+   "Ne pas tester les cas limites"
   ],
-  "prerequis_technique": "Séances 24 et 25.",
+  "prerequis_technique": "Séance 25 : script de synthèse guidé",
   "axes": [
-   "Correction du sujet 2022",
-   "Série SQL ciblée",
-   "Erreurs récurrentes"
+   "Exercices en autonomie",
+   "Correction et erreurs",
+   "Tests et remédiation"
   ],
   "objectifs_cours": [
-   "Analyser un sujet théorique complet et son barème.",
-   "Écrire les requêtes du sujet sans aide.",
-   "Identifier ses erreurs récurrentes en SQL."
-  ]
+   "Résoudre des exercices de synthèse sans aide.",
+   "Analyser ses erreurs et comprendre le corrigé.",
+   "Tester ses scripts et corriger les erreurs récurrentes."
+  ],
+  "contenuRevision": 1
  },
  "27": {
   "n": 27,
-  "titre": "BD — évolution de la structure et import / export SQL",
+  "titre": "JavaScript — exercices de synthèse portant sur String, Maths, Date, les styles et les événements",
   "date": "2027-01-18",
   "tri": 2,
   "nature": "cours",
-  "domaines": "SQL / BD",
-  "pages": "p. 95-96",
+  "domaines": "JavaScript",
+  "pages": "p. 91-94",
   "duree": 120,
   "objectifs": [
    {
-    "titre": "SQL · BD",
+    "titre": "String, Math et Date",
     "items": [
-     "Base de données",
-     "Table / relation",
-     "Clé composée",
-     "Relation 1:1"
+     "Réutiliser les méthodes des objets natifs dans un script",
+     "Vérifier les résultats dans la console"
     ]
    },
    {
-    "titre": "ALTER TABLE : ajouter, modifier, supprimer",
+    "titre": "Styles et événements DOM",
     "items": [
-     "Faire évoluer la structure d'une table sans perdre les données."
+     "Modifier classList, style et les attributs",
+     "Utiliser addEventListener et l’objet event"
     ]
    },
    {
-    "titre": "DROP TABLE / DROP DATABASE",
+    "titre": "Mini-projet interactif",
     "items": [
-     "Supprimer tables et base dans le bon ordre."
+     "Relier les calculs à l’affichage dans la page",
+     "Tester le projet dans le navigateur"
     ]
    }
   ],
   "methode": "Les connaissances se construisent et ne s'apprennent pas : le point de départ est l'action, à partir de laquelle l'apprenant engage une réflexion sur les objectifs de la séance.",
   "prerequis": [
-   "LDD et LMD (séances 4 et 5)"
+   "Séances 23 à 26"
   ],
   "criteres": [
-   "On modifie d'abord la structure, puis les données ; on sauvegarde toujours avant un DROP.",
-   "Produire : Trois évolutions de structure guidées : ajout de colonne, modification de type, ajout…",
-   "Éviter : DROP de la table référencée avant la table qui la référence."
+   "Le script modifie la page après un événement et le résultat est vérifié dans le navigateur.",
+   "Produire : un mini-projet avec calcul, style interactif et affichage dans la page.",
+   "Éviter : multiplier les écouteurs ou modifier un élément avant son chargement."
   ],
   "etapes": [
    {
     "etape": "Rappel",
     "duree": 15,
-    "prof": "Poser des questions pour rappeler les bases : LDD et LMD (séances 4 et 5).",
+    "prof": "Poser des questions pour rappeler les bases : Séances 23 à 26.",
     "eleves": "• Répondent aux questions",
-    "moyens": "XAMPP / phpMyAdmin · base d'examen"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Mise en situation",
     "duree": 10,
-    "prof": "Le club ajoute un champ « date d'inscription » et supprime une table devenue inutile : comment faire sans casser la base en production ? Présenter les consignes : Trois évolutions de structure guidées : ajout de colonne, modification de type, ajout d'une contrainte.",
+    "prof": "Une page doit réagir au clic, changer de style et afficher un résultat calculé sans recharger la page. Présenter les consignes : Un mini-projet interactif avec DOM, événement et affichage.",
     "eleves": "• Découvrent la situation et les consignes • Formulent le problème",
-    "moyens": "XAMPP / phpMyAdmin · base d'examen"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Constatations",
     "duree": 90,
-    "prof": "ALTER TABLE ... ADD / MODIFY / DROP ; ADD CONSTRAINT et DROP CONSTRAINT ; DROP TABLE, DROP DATABASE ; ordre des opérations et dépendances ; export et import de fichiers .sql (structure et données). Assister à la correction pour chaque élève ; Suppression ordonnée de deux tables liées, export complet de la base, restauration dans une seconde base et vérification par COUNT.",
-    "eleves": "• Réalisent l'activité • Corrigent leurs erreurs avec l'aide de l'enseignant",
-    "moyens": "XAMPP / phpMyAdmin · base d'examen"
+    "prof": "String, Math, Date, getElementById, querySelector, textContent, classList, style, setAttribute, addEventListener, event et setInterval. Assister à la correction pour chaque élève ; Exercices guidés puis mini-projet en binôme avec correction dans le navigateur.",
+    "eleves": "• Réalisent l’activité • Corrigent leurs erreurs avec l’aide de l’enseignant",
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Évaluation",
     "duree": 5,
-    "prof": "Demander aux élèves : • Base de données • Table / relation • Clé composée • DROP de la table référencée avant la table qui la référence. • ALTER sans vérifier les données existantes (troncature silencieuse).",
+    "prof": "Demander aux élèves : • Réutiliser les méthodes des objets natifs dans un script ; Vérifier les résultats dans la console • Modifier classList, style et les attributs ; Utiliser addEventListener et l’objet event • Relier les calculs à l’affichage dans la page ; Tester le projet dans le navigateur • Utiliser innerHTML avec une saisie libre non protégée.",
     "eleves": "• Répondent aux questions • Discutent entre eux pour valoriser leurs acquis",
-    "moyens": "XAMPP / phpMyAdmin · base d'examen"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    }
   ],
-  "maison": "Rédiger le script d'évolution de la base d'examen (trois instructions) et l'exporter.",
-  "trace": "On modifie d'abord la structure, puis les données ; on sauvegarde toujours avant un DROP.",
+  "maison": "Terminer le mini-projet et ajouter un deuxième événement.",
+  "trace": "Le DOM relie le JavaScript à la page : sélectionner, écouter puis modifier.",
   "erreurs": [
-   "DROP de la table référencée avant la table qui la référence.",
-   "ALTER sans vérifier les données existantes (troncature silencieuse)."
+   "Utiliser innerHTML avec une saisie libre non protégée",
+   "Oublier de charger le script après les éléments du DOM"
   ],
-  "prerequis_technique": "LDD et LMD (séances 4 et 5).",
+  "prerequis_technique": "Séances 23 à 26",
   "axes": [
-   "ALTER TABLE : ajouter, modifier, supprimer",
-   "DROP TABLE / DROP DATABASE",
-   "Import et export SQL"
+   "String, Math et Date",
+   "Styles et événements DOM",
+   "Mini-projet interactif"
   ],
   "objectifs_cours": [
-   "Faire évoluer la structure d'une table sans perdre les données.",
-   "Supprimer tables et base dans le bon ordre.",
-   "Exporter et restaurer une base au format SQL."
-  ]
+   "Réutiliser les objets natifs dans un exercice de synthèse.",
+   "Rendre une page interactive avec le DOM et les événements.",
+   "Réaliser et tester un mini-projet interactif."
+  ],
+  "contenuRevision": 1
  },
  "28": {
   "n": 28,
-  "titre": "Sujets théoriques de bac (2023 et 2024) — correction commentée",
+  "titre": "JavaScript — atelier : mini-projet interactif",
   "date": "2027-01-22",
   "tri": 2,
   "nature": "cours",
-  "domaines": "Bac théorique",
-  "pages": "p. 95-96",
+  "domaines": "JavaScript",
+  "pages": "p. 91-94",
   "duree": 120,
   "objectifs": [
    {
-    "titre": "Sujets 2023 et 2024",
+    "titre": "Conception du mini-projet",
     "items": [
-     "Traiter deux sujets théoriques récents dans les conditions de l'épreuve."
+     "Analyser les besoins et découper les tâches",
+     "Choisir DOM, événements, fonctions et objets natifs"
     ]
    },
    {
-    "titre": "Requêtes complètes",
+    "titre": "Réalisation guidée",
     "items": [
-     "Écrire des requêtes complètes (jointures, sous-requêtes, agrégats)."
+     "Écrire le script dans un fichier externe",
+     "Valider le formulaire et afficher le résultat"
     ]
    },
    {
-    "titre": "Attentes du correcteur",
+    "titre": "Test et correction",
     "items": [
-     "Formuler une synthèse des attentes du correcteur."
+     "Tester les cas valides et invalides",
+     "Corriger au barème et gérer le temps"
     ]
    }
   ],
@@ -2415,9 +2427,9 @@ const FICHES_4SI2 = {
    "Séances 23 à 27"
   ],
   "criteres": [
-   "Les sujets se ressemblent : la même famille de questions revient chaque année, seule la base change.",
-   "Produire : Sujet 2023 en 40 minutes, en conditions réelles.",
-   "Éviter : Perdre du temps sur une question à faible barème."
+   "Le projet fonctionne dans le navigateur et les cas valides comme invalides sont testés.",
+   "Produire : un mini-projet interactif complet, avec script externe et correction au barème.",
+   "Éviter : ajouter du code sans tester le résultat affiché."
   ],
   "etapes": [
    {
@@ -2425,47 +2437,48 @@ const FICHES_4SI2 = {
     "duree": 15,
     "prof": "Poser des questions pour rappeler les bases : Séances 23 à 27.",
     "eleves": "• Répondent aux questions",
-    "moyens": "Sujet du bac · barème · copies"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Mise en situation",
     "duree": 10,
-    "prof": "Les deux sujets sont traités en temps limité, puis corrigés au barème ; la classe construit collectivement une fiche « ce que le correcteur attend ». Présenter les consignes : Sujet 2023 en 40 minutes, en conditions réelles.",
+    "prof": "Un mini-projet interactif doit être réalisé en autonomie avant le DC3. Présenter les consignes : Un script externe avec DOM, événements, validation et objets natifs.",
     "eleves": "• Découvrent la situation et les consignes • Formulent le problème",
-    "moyens": "Sujet du bac · barème · copies"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Constatations",
     "duree": 90,
-    "prof": "Correction commentée des sujets 2023 et 2024 ; mise en évidence des questions récurrentes (schéma, contraintes, requêtes) et de leur formulation. Assister à la correction pour chaque élève ; Correction croisée du sujet 2024, puis rédaction collective de la fiche des attentes du correcteur (six règles).",
-    "eleves": "• Réalisent l'activité • Corrigent leurs erreurs avec l'aide de l'enseignant",
-    "moyens": "Sujet du bac · barème · copies"
+    "prof": "conception, réalisation, tests et correction ; sélection DOM, événements, validation, fonctions, String, Math et Date. Assister à la correction pour chaque élève ; Réalisation en conditions d’épreuve puis correction collective et points de méthode.",
+    "eleves": "• Réalisent l’activité • Corrigent leurs erreurs avec l’aide de l’enseignant",
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    },
    {
     "etape": "Évaluation",
     "duree": 5,
-    "prof": "Demander aux élèves : • Base de données • Table / relation • Clé composée • Perdre du temps sur une question à faible barème. • Ne pas justifier les clés dans la question de schéma.",
+    "prof": "Demander aux élèves : • Analyser les besoins et découper les tâches ; Choisir DOM, événements, fonctions et objets natifs • Écrire le script dans un fichier externe ; Valider le formulaire et afficher le résultat • Tester les cas valides et invalides ; Corriger au barème et gérer le temps • Ne pas tester les cas invalides.",
     "eleves": "• Répondent aux questions • Discutent entre eux pour valoriser leurs acquis",
-    "moyens": "Sujet du bac · barème · copies"
+    "moyens": "Annexe JavaScript · VS Code · navigateur"
    }
   ],
-  "maison": "Apprendre la fiche des attentes du correcteur et réviser pour le DC3 du 25 janvier.",
-  "trace": "Les sujets se ressemblent : la même famille de questions revient chaque année, seule la base change.",
+  "maison": "Finaliser le projet et préparer une courte explication de son fonctionnement.",
+  "trace": "Un projet réussi se découpe en tâches, se teste et se corrige avec un barème.",
   "erreurs": [
-   "Perdre du temps sur une question à faible barème.",
-   "Ne pas justifier les clés dans la question de schéma."
+   "Ne pas tester les cas invalides",
+   "Perdre du temps sur une partie sans vérifier le reste du projet"
   ],
-  "prerequis_technique": "Séances 23 à 27.",
+  "prerequis_technique": "Séances 23 à 27",
   "axes": [
-   "Sujets 2023 et 2024",
-   "Requêtes complètes",
-   "Attentes du correcteur"
+   "Conception du mini-projet",
+   "Réalisation guidée",
+   "Test et correction"
   ],
   "objectifs_cours": [
-   "Traiter deux sujets théoriques récents dans les conditions de l'épreuve.",
-   "Écrire des requêtes complètes (jointures, sous-requêtes, agrégats).",
-   "Formuler une synthèse des attentes du correcteur."
-  ]
+   "Découper un mini-projet et choisir les outils JavaScript adaptés.",
+   "Réaliser le script et relier le formulaire à la page.",
+   "Tester, corriger et argumenter son projet."
+  ],
+  "contenuRevision": 1
  },
  "29": {
   "n": 29,
